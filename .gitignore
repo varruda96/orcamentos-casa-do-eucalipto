@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+firebase_key.json
+config_local.json
+ultimo_pedido.json
+Orcamentos_Gerados/
+__pycache__/
+*.pyc
+.app_profile/
